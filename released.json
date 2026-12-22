@@ -1,0 +1,19 @@
+{
+  "maps": [
+    {
+      "device": "Symmetricom DCD 521HD",
+      "number": 1,
+      "som": {
+        "tag": "timing-asom-v1.0.0.dev3",
+        "label": "Timing ASOM 1.0.0.dev3 (development)",
+        "core": "1.0.0.dev3",
+        "development": true
+      },
+      "file": "Symmetricom DCD 521HD map 1 for Timing ASOM 1.0.0.dev3 (development ASOM).zip",
+      "released": "2026-12-22T00:34:16",
+      "size": 57869,
+      "sha256": "ba2b35b11c677addc2ec518e11844408364425c1e92143611c054717e37a3cf7",
+      "url": "https://github.com/davidoconnor-create/timeworx-released-maps/raw/main/Symmetricom%20DCD%20521HD/Symmetricom%20DCD%20521HD%20map%201%20for%20Timing%20ASOM%201.0.0.dev3%20%28development%20ASOM%29.zip"
+    }
+  ]
+}
