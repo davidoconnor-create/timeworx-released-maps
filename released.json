@@ -29,6 +29,21 @@
       "size": 41759,
       "sha256": "0fc737cb0ad06347b85329f2086d6b6aa162ad748b37d78eaca9a22f90be28e6",
       "url": "https://github.com/davidoconnor-create/timeworx-released-maps/raw/main/Meinberg%203000s/Meinberg%203000s%20map%201%20for%20Timing%20ASOM%201.0.0.dev4%20%28development%20ASOM%29.zip"
+    },
+    {
+      "device": "MikroTik hAP AC",
+      "number": 1,
+      "som": {
+        "tag": "traffic-som-v1.0.0.dev1",
+        "label": "Traffic SOM 1.0.0.dev1 (development)",
+        "core": null,
+        "development": true
+      },
+      "file": "MikroTik hAP AC map 1 for Traffic SOM 1.0.0.dev1 (development ASOM).zip",
+      "released": "2026-12-23T21:44:18",
+      "size": 19968,
+      "sha256": "a86f57d9921c2e8be03dffa124b6aa583e001ed1839cea63f53527950e6bd9c3",
+      "url": "https://github.com/davidoconnor-create/timeworx-released-maps/raw/main/MikroTik%20hAP%20AC/MikroTik%20hAP%20AC%20map%201%20for%20Traffic%20SOM%201.0.0.dev1%20%28development%20ASOM%29.zip"
     }
   ]
 }
