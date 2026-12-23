@@ -14,6 +14,21 @@
       "size": 57869,
       "sha256": "ba2b35b11c677addc2ec518e11844408364425c1e92143611c054717e37a3cf7",
       "url": "https://github.com/davidoconnor-create/timeworx-released-maps/raw/main/Symmetricom%20DCD%20521HD/Symmetricom%20DCD%20521HD%20map%201%20for%20Timing%20ASOM%201.0.0.dev3%20%28development%20ASOM%29.zip"
+    },
+    {
+      "device": "Meinberg 3000s",
+      "number": 1,
+      "som": {
+        "tag": "timing-asom-v1.0.0.dev4",
+        "label": "Timing ASOM 1.0.0.dev4 (development)",
+        "core": "1.0.0.dev3",
+        "development": true
+      },
+      "file": "Meinberg 3000s map 1 for Timing ASOM 1.0.0.dev4 (development ASOM).zip",
+      "released": "2026-12-23T00:51:58",
+      "size": 41759,
+      "sha256": "0fc737cb0ad06347b85329f2086d6b6aa162ad748b37d78eaca9a22f90be28e6",
+      "url": "https://github.com/davidoconnor-create/timeworx-released-maps/raw/main/Meinberg%203000s/Meinberg%203000s%20map%201%20for%20Timing%20ASOM%201.0.0.dev4%20%28development%20ASOM%29.zip"
     }
   ]
 }
